@@ -1,0 +1,45 @@
+﻿---
+title: "Synthetic Student Performance Analysis"
+output: html_document
+---
+
+# Purpose
+
+This document explains an R script designed to analyze synthetic student test scores.
+
+## Inputs
+
+- File: `student_scores.csv`
+- Data type: Synthetic student scores
+- Expected column: `Score`
+
+## R Code Example
+
+```{r}
+# Example using a small synthetic dataset
+scores <- data.frame(Score = c(75, 80, 90, 85, 70))
+
+# Calculate the average score
+mean(scores$Score)
+```
+
+## Outputs
+
+The R script is intended to produce:
+
+- Average student test scores
+- Summary statistics
+- Visualizations of student performance
+
+## AI Assistance Declaration
+
+AI Assistance Declaration: I used ChatGPT (GPT-6)
+on November 28, 2026, to suggest R Markdown
+formatting and documentation. Prompts used:
+"Suggest Markdown formatting and code block
+examples for a synthetic student performance
+analysis script." I will verify the Markdown
+through previewing and manually check the code.
+All final calculations will be done by myself.
+I am responsible for the accuracy and
+originality of this work.
